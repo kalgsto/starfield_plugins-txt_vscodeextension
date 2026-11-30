@@ -1,0 +1,22 @@
+{
+  "name": "Starfield Plugins",
+  "scopeName": "source.starfield-plugins",
+  "patterns": [
+    {
+      "name": "comment.line.number-sign.starfield-plugins",
+      "match": "^\\s*[#;].*$"
+    },
+    {
+      "name": "entity.name.section.separator.starfield-plugins",
+      "match": "^\\s*\\*?\\s*[^A-Za-z0-9#*;\\s].*$"
+    },
+    {
+      "name": "entity.name.type.class.enabled-mod.starfield-plugins",
+      "match": "^\\s*\\*\\s*[A-Za-z0-9].*$"
+    },
+    {
+      "name": "invalid.deprecated.disabled-mod.starfield-plugins",
+      "match": "^\\s*[A-Za-z0-9].*$"
+    }
+  ]
+}
