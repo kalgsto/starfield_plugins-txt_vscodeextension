@@ -1,0 +1,144 @@
+{
+  "name": "starfield-plugins",
+  "displayName": "Starfield Plugins Highlighter",
+  "description": "Syntax highlighting, custom colors, and load order management for Starfield's plugins.txt file.",
+  "version": "1.2.1",
+  "publisher": "fearthereaper",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kalgsto/starfield_plugins-txt_vscodeextension.git"
+  },
+  "homepage": "https://github.com/kalgsto/starfield_plugins-txt_vscodeextension#readme",
+  "bugs": {
+    "url": "https://github.com/kalgsto/starfield_plugins-txt_vscodeextension/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "starfield",
+    "plugins.txt",
+    "plugins",
+    "load order",
+    "modding",
+    "sfse",
+    "esm"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "npx @vscode/vsce package --no-dependencies"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "starfield-plugins",
+        "aliases": [
+          "Starfield Plugins",
+          "starfield-plugins"
+        ],
+        "filenames": [
+          "plugins.txt",
+          "Plugins.txt",
+          "loadorder.txt",
+          "LoadOrder.txt"
+        ],
+        "filenamePatterns": [
+          "**/plugins.txt",
+          "**/Plugins.txt",
+          "**/loadorder.txt",
+          "**/LoadOrder.txt",
+          "**/Starfield/plugins.txt",
+          "**/Starfield/Plugins.txt",
+          "**/Local/Starfield/plugins.txt",
+          "**/Local/Starfield/Plugins.txt",
+          "**/AppData/Local/Starfield/plugins.txt",
+          "**/AppData/Local/Starfield/Plugins.txt"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "starfield-plugins",
+        "scopeName": "source.starfield-plugins",
+        "path": "./syntaxes/starfield-plugins.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "title": "Starfield Plugins Highlighter",
+      "properties": {
+        "starfieldPlugins.decorations.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable universal real-time coloration in plugins.txt (guarantees consistent colors across all VS Code themes)."
+        },
+        "starfieldPlugins.colors.enabledMod": {
+          "type": "string",
+          "default": "#4EC9B0",
+          "description": "Color for active/enabled plugins (*mod.esm) in dark themes."
+        },
+        "starfieldPlugins.colors.disabledMod": {
+          "type": "string",
+          "default": "#F44747",
+          "description": "Color for inactive/disabled plugins (mod.esm) in dark themes."
+        },
+        "starfieldPlugins.colors.separator": {
+          "type": "string",
+          "default": "#DCDCAA",
+          "description": "Color for category separators (_____-section-_____.esm) in dark themes."
+        },
+        "starfieldPlugins.colors.comment": {
+          "type": "string",
+          "default": "#6A9955",
+          "description": "Color for comments (# ..., ; ...) in dark themes."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "starfield-plugins.openPluginsTxt",
+        "title": "Starfield: Open plugins.txt (%LOCALAPPDATA%\\Starfield)"
+      },
+      {
+        "command": "starfield-plugins.togglePlugin",
+        "title": "Starfield: Toggle Plugin Active State (Enable / Disable)"
+      },
+      {
+        "command": "starfield-plugins.showStats",
+        "title": "Starfield: Show Load Order Statistics"
+      },
+      {
+        "command": "starfield-plugins.refreshDecorations",
+        "title": "Starfield: Refresh Plugin Highlighting"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "starfield-plugins.togglePlugin",
+        "key": "alt+x",
+        "when": "editorTextFocus && editorLangId == starfield-plugins"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "starfield-plugins.togglePlugin",
+          "when": "editorLangId == starfield-plugins",
+          "group": "1_modification"
+        },
+        {
+          "command": "starfield-plugins.showStats",
+          "when": "editorLangId == starfield-plugins",
+          "group": "1_modification"
+        }
+      ]
+    }
+  }
+}
