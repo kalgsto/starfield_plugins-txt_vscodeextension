@@ -8,11 +8,11 @@
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kalgsto/starfield_plugins-txt_vscodeextension.git"
+    "url": "https://github.com/RealFearTheReaper/starfield_plugins-txt_vscodeextension.git"
   },
-  "homepage": "https://github.com/kalgsto/starfield_plugins-txt_vscodeextension#readme",
+  "homepage": "https://github.com/RealFearTheReaper/starfield_plugins-txt_vscodeextension#readme",
   "bugs": {
-    "url": "https://github.com/kalgsto/starfield_plugins-txt_vscodeextension/issues"
+    "url": "https://github.com/RealFearTheReaper/starfield_plugins-txt_vscodeextension/issues"
   },
   "engines": {
     "vscode": "^1.80.0"

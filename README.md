@@ -2,7 +2,7 @@
 
 [![Visual Studio Code](https://img.shields.io/badge/VS%20Code-Extension-007ACC?logo=visualstudiocode)](https://code.visualstudio.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-1.2.1-blue.svg)](https://github.com/kalgsto/starfield_plugins-txt_vscodeextension/releases)
+[![Version](https://img.shields.io/badge/version-1.2.1-blue.svg)](https://github.com/RealFearTheReaper/starfield_plugins-txt_vscodeextension/releases)
 
 A high-visibility syntax highlighter and load-order helper for Starfield's `plugins.txt` file in VS Code. Built for modders and players managing `%LOCALAPPDATA%\Starfield\plugins.txt` (or `%APPDATA%\Local\Starfield\Plugins.txt`).
 
@@ -69,7 +69,7 @@ Run **`Starfield: Refresh Plugin Highlighting`** from the Command Palette to rel
 
 ### Method 1: Install via VS Code VSIX (Recommended)
 
-1. Download **`starfield-plugins-1.2.1.vsix`** from the [Releases](https://github.com/kalgsto/starfield_plugins-txt_vscodeextension/releases) page.
+1. Download **`starfield-plugins-1.2.1.vsix`** from the [Releases](https://github.com/RealFearTheReaper/starfield_plugins-txt_vscodeextension/releases) page.
 2. In VS Code, press `Ctrl + Shift + P`.
 3. Select **`Extensions: Install from VSIX...`**.
 4. Choose the downloaded `.vsix` file.
@@ -84,4 +84,4 @@ Copy the extension folder into your VS Code extensions directory:
 
 ## License
 
-Licensed under the [MIT License](LICENSE). Created by **fearthereaper** (@kalgsto).
+Licensed under the [MIT License](LICENSE). Created by **FearTheReaper** (@RealFearTheReaper).
